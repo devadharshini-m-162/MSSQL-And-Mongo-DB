@@ -8,12 +8,10 @@ A collection of hands-on database assignments covering **Microsoft SQL Server (M
 MSSQL-And-Mongo-DB/
 │
 ├── Day-5/
-│
 ├── Day-6/
-│
 ├── Day-7/
-│
 ├── Day-8/
+├── Day-9/
 │
 └── README.md
 ```
@@ -73,6 +71,24 @@ Assignment domains:
 Contains additional SQL Server and MongoDB assignment sets, extending the practical implementation of database operations and query techniques.
 
 Refer to the individual Day-8 assignment files for the specific tasks and implementations.
+
+### Day 9 – Views, Stored Procedures, Functions and Cursors
+
+Focuses on implementing database-level business logic, reusable database objects, and procedural operations using SQL Server and MongoDB.
+
+Topics include:
+- SQL Server views and updatable views with `WITH CHECK OPTION`.
+- Stored procedures with input and output parameters.
+- Transactions and error handling using `TRY...CATCH`.
+- Scalar functions and table-valued functions.
+- Cursor-based processing and set-based operations.
+- MongoDB views using `db.createView()`.
+- Comparison of cursor-based and set-based approaches.
+
+Assignment domains:
+- Retail Order Fulfilment
+- Insurance Premium Processing
+- Telecom Low-Balance Follow-up
 
 ## File Formats
 
